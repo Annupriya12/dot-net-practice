@@ -1,0 +1,14 @@
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/PracticeStart.GeneratedMSBuildEditorConfig.editorconfig
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/PracticeStart.AssemblyInfoInputs.cache
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/PracticeStart.AssemblyInfo.cs
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/PracticeStart.csproj.CoreCompileInputs.cache
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/bin/Debug/net10.0/PracticeStart
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/bin/Debug/net10.0/PracticeStart.deps.json
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/bin/Debug/net10.0/PracticeStart.runtimeconfig.json
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/bin/Debug/net10.0/PracticeStart.dll
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/bin/Debug/net10.0/PracticeStart.pdb
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/PracticeStart.dll
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/refint/PracticeStart.dll
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/PracticeStart.pdb
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/PracticeStart.genruntimeconfig.cache
+/Users/prabhatsingh/AnnuPriyaDotnet/PracticeStart/obj/Debug/net10.0/ref/PracticeStart.dll
